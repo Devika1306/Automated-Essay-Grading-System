@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Automated Essay Grading System</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right,#4facfe,#00f2fe);
+            margin:0;
+            padding:0;
+        }
+
+        .navbar{
+            background:#052c65;
+            color:white;
+            padding:15px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            font-size:24px;
+            font-weight:bold;
+        }
+        .nav-links{
+    display:flex;
+    gap:20px;
+}
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:18px;
+}
+
+.nav-links a:hover{
+    color:#87cefa;
+}
+        .container{
+            width:80%;
+            margin:40px auto;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0px 0px 15px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            color:#052c65;
+            text-align:center;
+        }
+
+        h2{
+            color:#052c65;
+        }
+
+        .btn{
+            display:inline-block;
+            background:#052c65;
+            color:white;
+            padding:12px 25px;
+            text-decoration:none;
+            border-radius:8px;
+            margin-top:20px;
+        }
+
+        .btn:hover{
+            background:#084298;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+    <div class="logo">
+        Automated Essay Grading System
+    </div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/evaluate">Evaluate Essay</a>
+    </div>
+
+</div>
+<div class="container">
+
+    <h1>Welcome to Automated Essay Grading System</h1>
+
+    <h2>Project Introduction</h2>
+
+    <p>
+        This project evaluates student essays automatically using
+        Natural Language Processing (NLP) and Machine Learning.
+    </p>
+
+    <p>
+        The system compares student essays with reference essays,
+        performs sentiment analysis, extracts NLP features,
+        predicts scores, and generates feedback.
+    </p>
+
+    <h2>Technologies Used</h2>
+
+    <ul>
+        <li>Python</li>
+        <li>Flask</li>
+        <li>Natural Language Processing (NLP)</li>
+        <li>Machine Learning</li>
+        <li>TF-IDF Vectorization</li>
+        <li>Linear Regression</li>
+    </ul>
+
+    <a href="/evaluate" class="btn">
+        Start Essay Evaluation
+    </a>
+
+</div>
+
+</body>
+</html>
